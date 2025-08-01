@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ann Export Consultant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="logo.jpg" />
+
+</head>
+<body>
+  <!-- Intro Animation -->
+<div id="intro-overlay">
+  <div class="intro-content">
+    <img src="logo.jpg" alt="Logo" class="intro-logo" />
+    <h1 class="intro-title">Ann Export Consultant</h1>
+  </div>
+</div>
+
+
+<!-- Fullscreen Hero Split -->
+  <section class="hero-split">
+    <div class="hero-left">
+      <img src="logo.jpg" alt="Ann Export Consultant Logo" />
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-right-inner">
+        <nav class="hero-nav">
+          <!-- Desktop Navigation -->
+          <div class="nav-links desktop-nav">
+            <div class="lang lang-en">
+              <a href="#home">Home</a>
+              <a href="#about">About</a>
+              <a href="#services">Services</a>
+              <a href="#blog">Blog</a>
+              <a href="#contact">Contact</a>
+            </div>
+            <div class="lang lang-vi">
+              <a href="#home">Trang chủ</a>
+              <a href="#about">Giới thiệu</a>
+              <a href="#services">Dịch vụ</a>
+              <a href="#blog">Bài viết</a>
+              <a href="#contact">Liên hệ</a>
+            </div>
+          </div>
+
+          <!-- Language Toggle -->
+          <div class="lang-toggle">
+            <input id="language-toggle" class="check-toggle check-toggle-round-flat" type="checkbox" />
+            <label for="language-toggle"></label>
+            <span class="on">VN</span>
+            <span class="off">EN</span>
+          </div>
+
+          <!-- Hamburger Button -->
+          <button class="hamburger" id="hamburger">&#9776;</button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+          <div class="lang lang-en">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="lang lang-vi">
+            <a href="#home">Trang chủ</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#services">Dịch vụ</a>
+            <a href="#blog">Bài viết</a>
+            <a href="#contact">Liên hệ</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- HOME Section -->
+  <section id="home">
+  <!-- Vietnamese -->
+  <div class="lang lang-vi home-block">
+    <h2 class="home-title fade-up fade-delay-1">🌏 Vietnam Export Consultant & Sourcing Partner</h2>
+    <p class="home-subtitle fade-up fade-delay-2">
+      Kết nối buyer toàn cầu với nguồn hàng nông sản, thực phẩm chất lượng từ Việt Nam.
+    </p>
+    <div class="cta fade-up fade-delay-3">
+      <a href="#contact">Đặt lịch tư vấn miễn phí</a>
+      <a href="#services">Xem dịch vụ</a>
+    </div>
+  </div>
+
+  <!-- English -->
+  <div class="lang lang-en home-block">
+    <h2 class="home-title fade-up fade-delay-1">🌏 Vietnam Export Consultant & Sourcing Partner</h2>
+    <p class="home-subtitle fade-up fade-delay-2">
+      Connecting global buyers with high-quality agricultural and food products from Vietnam.
+    </p>
+    <div class="cta fade-up fade-delay-3">
+      <a href="#contact">Book Free Consultation</a>
+      <a href="#services">View Services</a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ABOUT Section -->
+  <section id="about" class="about-section fade-up">
+    <div class="about-container">
+      <div class="about-slider">
+        <div class="slides">
+          <img src="aboutme.jpg" alt="Ann Export Consultant">
+          <img src="about1me.jpg" alt="Ann Export Consultant">
+          <img src="about2me.jpg" alt="Ann Export Consultant">
+        </div>
+        <div class="dots">
+          <span class="dot" onclick="showSlide(0)"></span>
+          <span class="dot" onclick="showSlide(1)"></span>
+          <span class="dot" onclick="showSlide(2)"></span>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <h2 class="lang lang-en">About Me</h2>
+        <h2 class="lang lang-vi">Giới thiệu</h2>
+
+        <p class="lang lang-vi">
+          Tôi là Ann - chuyên gia tư vấn với hơn 15 năm kinh nghiệm trong lĩnh vực xuất khẩu thực phẩm và nông sản. Tôi đã trực tiếp hỗ trợ nhiều doanh nghiệp xuất khẩu thành công sang Mỹ, EU và Nhật Bản.
+        </p>
+        <p class="lang lang-vi">
+          <strong>Điểm mạnh: Hiểu biết về chứng nhận quốc tế (FDA, HACCP, BRC...), sourcing, logistics và đàm phán quốc tế.
+        </p>
+
+        <p class="lang lang-en">
+          I'm Ann - an export consultant with over 15 years of experience in exporting food and agricultural products from Vietnam. I've supported many companies in successfully exporting to the US, EU, and Japan.
+        </p>
+        <p class="lang lang-en">
+          <strong>Strengths: Deep knowledge of international certifications (FDA, HACCP, BRC...), sourcing, logistics, and international negotiation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES Section -->
+  <section id="services" class="services-section fade-up">
+  <div class="section-container">
+    <h2 class="lang lang-en">Services</h2>
+    <h2 class="lang lang-vi">Dịch vụ</h2>
+
+    <div class="service-list">
+      <div class="service-item">
+        <h3 class="lang lang-en">1. Sourcing & Buyer Representation</h3>
+        <h3 class="lang lang-vi">1. Dịch vụ sourcing & đại diện cho buyer</h3>
+        <ul>
+          <li class="lang lang-en">Find reliable suppliers in Vietnam</li>
+          <li class="lang lang-en">Negotiate, QC, and supervise shipments</li>
+          <li class="lang lang-vi">Tìm kiếm nhà cung cấp uy tín tại Việt Nam</li>
+          <li class="lang lang-vi">Đàm phán, kiểm tra chất lượng, giám sát đơn hàng</li>
+        </ul>
+      </div>
+
+      <div class="service-item">
+        <h3 class="lang lang-en">2. Export Consulting for Vietnamese Businesses</h3>
+        <h3 class="lang lang-vi">2. Tư vấn xuất khẩu cho doanh nghiệp Việt</h3>
+        <ul>
+          <li class="lang lang-en">Train staff, draft contracts, and build export roadmap</li>
+          <li class="lang lang-vi">Đào tạo nhân sự, soạn hợp đồng, xây dựng lộ trình xuất khẩu</li>
+        </ul>
+      </div>
+
+      <div class="service-item">
+        <h3 class="lang lang-en">3. One-on-One Coaching</h3>
+        <h3 class="lang lang-vi">3. Huấn luyện 1-1</h3>
+        <ul>
+          <li class="lang lang-en">Tailored for individuals starting their export business</li>
+          <li class="lang lang-vi">Dành cho cá nhân khởi nghiệp trong ngành xuất khẩu</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Blog Text Content -->
+<section id="blog" class="blog-section fade-up">
+  <div class="section-container">
+    
+    <!-- Vietnamese Content -->
+    <div class="blog-text lang-vi">
+      <h2>Blog / Kiến thức</h2>
+      <p>
+        5 bước để bắt đầu xuất khẩu nông sản bao gồm:<br>
+        So sánh FOB – CIF – DDP, và Checklist chứng từ khi xuất hàng đi Mỹ.
+      </p>
+    </div>
+
+    <!-- English Content -->
+    <div class="blog-text lang-en">
+      <h2>Blog / Knowledge</h2>
+      <p>5 Steps to Start Exporting Agricultural Products:<br>
+          Compare FOB – CIF – DDP
+        Document Checklist for Exporting to the US
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Shared Image Gallery -->
+  <div class="blog-gallery">
+    <div class="gallery-track">
+      <img src="blog1.jpg" alt="Roasting coffee beans" />
+      <img src="blog2.jpg" alt="Container loading" />
+      <img src="blog3.jpg" alt="Boxes prepared for export" />
+      <img src="blog4.jpg" alt="Coffee beans ready for export" />
+      <img src="blog5.jpg" alt="Coffee beans in a container" />
+      <img src="blog6.jpg" alt="Coffee beans in a container" />
+      <img src="blog7.jpg" alt="Coffee beans in a container" />
+      <img src="blog8.jpg" alt="Coffee beans in a container" />
+      <img src="blog9.jpg" alt="Coffee beans in a container" />
+    </div>
+  </div>
+</section>
+
+  
+<!-- CONTACT Section -->
+<section id="contact" class="contact-section fade-up">
+  <div class="contact-content">
+    <h2 class="lang lang-vi">Liên hệ</h2>
+    <p class="lang lang-vi">Gửi email hoặc đặt lịch hẹn để bắt đầu.</p>
+
+    <h2 class="lang lang-en">Contact</h2>
+    <p class="lang lang-en">Email us or book a consultation call to get started.</p>
+    <form action="https://formspree.io/f/yourformid" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name / Tên của bạn" required>
+      <input type="email" name="email" placeholder="Your Email / Email của bạn" required>
+      <textarea name="message" rows="5" placeholder="Message / Nội dung" required></textarea>
+      <button type="submit">Send / Gửi</button>
+    </form>
+  </div>
+</section>
+  
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <span>&copy; 2025 Ann Export Consultant. All rights reserved.</span>
+    
+    <div class="footer-social">
+      <a href="https://www.youtube.com/yourchannel" target="_blank" aria-label="YouTube">
+        <i class="fab fa-youtube"></i>
+      </a>
+      <a href="https://wa.me/84934050520" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://zalo.me/84934050520" target="_blank" aria-label="Zalo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/2048px-Icon_of_Zalo.svg.png" alt="Zalo" class="zalo-icon" />
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Language Toggle Script -->
+<script>
+  // Language toggle
+  const toggle = document.getElementById("language-toggle");
+  const langEn = document.querySelectorAll(".lang-en");
+  const langVi = document.querySelectorAll(".lang-vi");
+
+  function updateLanguageView(isEnglish) {
+    langEn.forEach(el => el.style.display = isEnglish ? "flex" : "none");
+    langVi.forEach(el => el.style.display = isEnglish ? "none" : "flex");
+  }
+
+  toggle.addEventListener("change", () => {
+    updateLanguageView(toggle.checked);
+  });
+
+  // Initial language view on load
+  updateLanguageView(toggle.checked);
+
+  // Scroll fade-up animation
+  const fadeUpElements = document.querySelectorAll(".fade-up");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in-view");
+      } else {
+        entry.target.classList.remove("in-view");
+      }
+    });
+  }, { threshold: 0.1 });
+
+  fadeUpElements.forEach(el => observer.observe(el));
+
+  // About section image slider (optional feature)
+  const slides = document.querySelector(".about-slider .slides");
+  const dots = document.querySelectorAll(".dot");
+  let currentSlide = 0;
+
+  function showSlide(index) {
+    if (!slides) return;
+    currentSlide = index;
+    slides.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach(dot => dot.classList.remove("active"));
+    if (dots[index]) dots[index].classList.add("active");
+  }
+
+  if (slides && dots.length > 0) {
+    showSlide(0);
+  }
+
+  // Mobile menu toggle
+  const hamburger = document.getElementById("hamburger");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  hamburger.addEventListener("click", () => {
+    mobileMenu.classList.toggle("active");
+  });
+  const menuLinks = document.querySelectorAll('.mobile-menu a');
+
+  menuLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('active');
+    });
+  });
+   window.addEventListener("load", () => {
+    setTimeout(() => {
+      document.body.classList.add("intro-done");
+    }, 2500); // match fadeOut time
+  });
+
+</script>
+
+</body>
+</html>
